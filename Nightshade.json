@@ -25,7 +25,7 @@
       "#CDC878"
     ],
     "INTERACTIVE_HOVER": [
-      "#F7EFAC"
+      "#251E1F"
     ],
     "CHANNELS_DEFAULT": [
       "#D2CDD4"
@@ -46,25 +46,25 @@
       "#D2CDD4"
     ],
     "ANDROID_NAVIGATION_SCRIM_BACKGROUND": [
-      "#330042"
+      "#483853"
     ],
     "CHAT_BACKGROUND": [
-      "#330042"
+      "#483853"
     ],
     "BACKGROUND_MOBILE_PRIMARY": [
-      "#330042"
+      "#483853"
     ],
     "BACKGROUND_PRIMARY": [
-      "#330042"
+      "#483853"
     ],
     "BG_BASE_PRIMARY": [
-      "#330042"
+      "#483853"
     ],
     "HOME_BACKGROUND": [
-      "#330042"
+      "#483853"
     ],
     "STATUS_DANGER_TEXT": [
-      "#330042"
+      "#483853"
     ],
     "BACKGROUND_FLOATING": [
       "#554758"
@@ -257,8 +257,8 @@
     "PRIMARY_360": "#CDC878",
     "PRIMARY_500": "#CDC878",
     "PRIMARY_530": "#CDC878",
-    "BRAND_560": "#F7EFAC",
-    "PRIMARY_400": "#F7EFAC",
+    "BRAND_560": "#251E1F",
+    "PRIMARY_400": "#251E1F",
     "PLUM_9": "#D2CDD4",
     "PLUM_10": "#D2CDD4",
     "PLUM_11": "#D2CDD4",
@@ -266,13 +266,13 @@
     "PRIMARY_730": "#D2CDD4",
     "ROLE_DEFAULT": "#D2CDD4",
     "WHITE_630": "#D2CDD4",
-    "PLUM_17": "#330042",
-    "PLUM_20": "#330042",
-    "PLUM_24": "#330042",
-    "PLUM_25": "#330042",
-    "PRIMARY_600": "#330042",
-    "PRIMARY_DARK_700": "#330042",
-    "PRIMARY_DARK_800": "#330042",
+    "PLUM_17": "#483853",
+    "PLUM_20": "#483853",
+    "PLUM_24": "#483853",
+    "PLUM_25": "#483853",
+    "PRIMARY_600": "#483853",
+    "PRIMARY_DARK_700": "#483853",
+    "PRIMARY_DARK_800": "#483853",
     "PLUM_16": "#554758",
     "PLUM_19": "#554758",
     "PLUM_21": "#554758",
@@ -310,8 +310,8 @@
   "spec": 2,
   "background": {
     "url": "https://cdn.discordapp.com/attachments/1259622168744956009/1587186877323288829/Untitled172_20261228161011.png?ex=6b340678&is=6b32b4f8&hm=3fb0033824973db7b22fd0a20fb257284932dce7439dd0675df68cba86f0a393&",
-    "alpha": 0.76,
-    "size": "cover",
+    "alpha": 0.54,
+w    "size": "cover",
     "position": "center"
   }
 }
